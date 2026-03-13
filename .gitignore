@@ -1,0 +1,42 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary files
+*~
+
+# Virtual environments
+venv/
+bev/
+.env/
+
+# Model checkpoints
+checkpoints/
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.tar.gz
+
+# Logs
+logs/
+logs*/
+
+# Datasets
+nuscenes*/
+data/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/

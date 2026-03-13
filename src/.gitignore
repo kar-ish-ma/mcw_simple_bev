@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Checkpoints and large binaries (download via get_rgb_model.sh / get_rad_model.sh)
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Logs and outputs
+logs*/
+*.log
+runs/
+
+# Dataset paths (keep code; data lives elsewhere)
+nuscenes/
+*lyft*/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*~
+
+# Jupyter
+.ipynb_checkpoints/
